@@ -1,0 +1,8 @@
+{
+  "key": "YOUR_API_KEY",
+  "block": ["vpn", "tor", "datacenter"],
+  "cache_hours": 6,
+  "log": true,
+  "checking": "Checking your connection...",
+  "message": "Turn off your VPN or proxy and join again. If you don't use one, talk to us on Discord."
+}
